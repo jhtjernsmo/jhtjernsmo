@@ -56,8 +56,8 @@ function header(theme, rows) {
   <text x="32" y="52" font-family="${MONO}" font-size="12.5" fill="${t.muted}" letter-spacing="0.6">TJERNSMO.NO</text>
   <text x="32" y="98" font-family="${SANS}" font-size="31" font-weight="600" fill="${t.strong}">Jonas Hollund</text>
   <text x="32" y="136" font-family="${SANS}" font-size="31" font-weight="600" fill="${t.strong}">Tjernsmo</text>
-  <text x="32" y="172" font-family="${SANS}" font-size="15.5" fill="${t.text}">Developer in Oslo. I build my own</text>
-  <text x="32" y="194" font-family="${SANS}" font-size="15.5" fill="${t.text}">products end to end, and ship them.</text>
+  <text x="32" y="172" font-family="${SANS}" font-size="15.5" fill="${t.text}">Developer in Oslo.</text>
+  <text x="32" y="194" font-family="${SANS}" font-size="15.5" fill="${t.text}">I build for fun.</text>
   <rect x="32" y="214" width="28" height="2" fill="${t.accent}"/>
   <line x1="${listX - 32}" y1="32" x2="${listX - 32}" y2="${H - 32}" stroke="${t.line}"/>
   <text x="${listX}" y="52" font-family="${MONO}" font-size="12.5" fill="${t.muted}" letter-spacing="0.6">OPEN SOURCE</text>

@@ -3,8 +3,8 @@
   <text x="32" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#75777c" letter-spacing="0.6">TJERNSMO.NO</text>
   <text x="32" y="98" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="31" font-weight="600" fill="#17181a">Jonas Hollund</text>
   <text x="32" y="136" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="31" font-weight="600" fill="#17181a">Tjernsmo</text>
-  <text x="32" y="172" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" fill="#44464b">Developer in Oslo. I build my own</text>
-  <text x="32" y="194" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" fill="#44464b">products end to end, and ship them.</text>
+  <text x="32" y="172" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" fill="#44464b">Developer in Oslo.</text>
+  <text x="32" y="194" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" fill="#44464b">I build for fun.</text>
   <rect x="32" y="214" width="28" height="2" fill="#9a5418"/>
   <line x1="368" y1="32" x2="368" y2="218" stroke="#e2e0d9"/>
   <text x="400" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#75777c" letter-spacing="0.6">OPEN SOURCE</text>
