@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="250" viewBox="0 0 840 250" role="img" aria-label="Jonas Hollund Tjernsmo, developer in Oslo. Open-source projects: Fjord, Argos, Crane, norfaktura.">
+  <rect x="0.5" y="0.5" width="839" height="249" rx="12" fill="#15171a" stroke="#2a2d32"/>
+  <text x="32" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#7d8188" letter-spacing="0.6">TJERNSMO.NO</text>
+  <text x="32" y="98" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="31" font-weight="600" fill="#eceae4">Jonas Hollund</text>
+  <text x="32" y="136" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="31" font-weight="600" fill="#eceae4">Tjernsmo</text>
+  <text x="32" y="172" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" fill="#b4b7bc">Developer in Oslo. I build my own</text>
+  <text x="32" y="194" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" fill="#b4b7bc">products end to end, and ship them.</text>
+  <rect x="32" y="214" width="28" height="2" fill="#e0a96d"/>
+  <line x1="368" y1="32" x2="368" y2="218" stroke="#2a2d32"/>
+  <text x="400" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#7d8188" letter-spacing="0.6">OPEN SOURCE</text>
+  <text x="400" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14"><tspan fill="#e0a96d">fjord</tspan></text>
+  <text x="512" y="92" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#b4b7bc">local-first project manager</text>
+  <text x="808" y="92" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#7d8188">v0.2.32</text>
+  <text x="400" y="126" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14"><tspan fill="#e0a96d">argos</tspan></text>
+  <text x="512" y="126" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#b4b7bc">context engine for AI agents</text>
+  <text x="808" y="126" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#7d8188">v0.1.0</text>
+  <text x="400" y="160" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14"><tspan fill="#e0a96d">crane</tspan></text>
+  <text x="512" y="160" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#b4b7bc">API client that keeps secrets</text>
+  <text x="808" y="160" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#7d8188">v0.1.3</text>
+  <text x="400" y="194" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14"><tspan fill="#e0a96d">norfaktura</tspan></text>
+  <text x="512" y="194" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#b4b7bc">Norwegian invoicing in TS</text>
+  
+</svg>
