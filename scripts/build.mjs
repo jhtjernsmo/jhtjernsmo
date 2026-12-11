@@ -9,7 +9,7 @@ const PROJECTS = [
   { repo: 'fjord', name: 'Fjord', what: 'local-first project manager' },
   { repo: 'argos', name: 'Argos', what: 'context engine for AI agents', npm: 'argos-map' },
   { repo: 'crane', name: 'Crane', what: 'API client that keeps secrets' },
-  { repo: 'norfaktura', name: 'norfaktura', what: 'Norwegian invoicing in TS' },
+  { repo: 'norfaktura', name: 'norfaktura', what: 'Norwegian invoicing in TS', npm: 'norfaktura' },
 ]
 const THEMES = {
   dark: { bg: '#15171a', line: '#2a2d32', text: '#b4b7bc', strong: '#eceae4', muted: '#7d8188', accent: '#e0a96d' },
