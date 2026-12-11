@@ -5,8 +5,6 @@
   </picture>
 </a>
 
-I work as a software engineer, and before that I was an engine technician and smoke diver in the Norwegian Armed Forces. Outside work I build my own products end to end: design, code, release pipelines and the website. Most of them keep your data on your own machine.
-
 ### Projects
 
 | | |
