@@ -18,9 +18,9 @@
 ### Latest releases
 
 <!-- releases:start -->
-- **Crane** [v0.2.0](https://github.com/jhtjernsmo/crane/releases/tag/v0.2.0) · today
-- **Argos** [npm 0.1.1](https://www.npmjs.com/package/argos-map) · yesterday
-- **norfaktura** [npm 0.1.0](https://www.npmjs.com/package/norfaktura) · 5 days ago
+- **Crane** [v0.2.0](https://github.com/jhtjernsmo/crane/releases/tag/v0.2.0) · yesterday
+- **Argos** [npm 0.1.1](https://www.npmjs.com/package/argos-map) · 2 days ago
+- **norfaktura** [npm 0.1.0](https://www.npmjs.com/package/norfaktura) · 6 days ago
 - **Fjord** [v0.2.32](https://github.com/jhtjernsmo/fjord/releases/tag/v0.2.32) · October 2026
 <!-- releases:end -->
 
